@@ -1,6 +1,6 @@
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, ContextTypes, filters
-BOT_TOKEN = "8261368211:AAEboODzyxWPQAJkbFUzVqRoqcLqQ4ZUAAI"
+BOT_TOKEN = ""
 async def get_file_id(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if not update.message:
         return
